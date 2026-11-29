@@ -29,4 +29,4 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **Raygun** (instrument) | 1.2.0 | [Raygun-1.2.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Raygun-v1.2.0/Raygun-1.2.0-mac.zip) |
 | **Oido** (app) | 15.53.0 | [Oido-15.53.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.53.0/Oido-15.53.0-mac.zip) |
 | **Chart** (midi) | 0.5.5 | [Chart-0.5.5-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.5.5/Chart-0.5.5-mac.zip) |
-| **DZ Central** (app) | 1.7.1 | [DZCentral-1.7.1-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/DZCentral-v1.7.1/DZCentral-1.7.1-mac.zip) |
+| **DZ Central** (app) | 1.7.2 | [DZCentral-1.7.2-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/DZCentral-v1.7.2/DZCentral-1.7.2-mac.zip) |
