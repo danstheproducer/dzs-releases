@@ -15,5 +15,5 @@ Salvage	instrument	Salvage.component	1.0.0	Salvage-v1.0.0	Salvage-1.0.0-mac.zip	
 Impostor	effect	Impostor.component	1.1.0	Impostor-v1.1.0	Impostor-1.1.0-mac.zip	c12dc9e66d0ea05f24e4d514e60d81337e808d49e097ace624fe5c7c8e3d7f2f	4305405	2026-11-26	Impostor 1.1.0	
 Raygun	instrument	Raygun.component	1.2.0	Raygun-v1.2.0	Raygun-1.2.0-mac.zip	3da53bf69486555b840ddf251020a37decbe86049974e96b3c6068c657cd2095	3380997	2026-11-26	Raygun 1.2.0	
 DZ Central	app	DZ Central.app	1.7.0	DZCentral-v1.7.0	DZCentral-1.7.0-mac.zip	31bcb88bdb1b655a1577b35569915f3d7955a23c93c789c1f12d8017696d0320	6511283	2026-11-27	apps besides DZ Central (for Oido)	-	-
-Multichord CC	midi	Multichord CC.component	0.2.0	MultichordCC-v0.2.0	MultichordCC-0.2.0-mac.zip	2a047506eb1145352be1ad79e113654e36d97421ec91afdfef7a1233312ce9e3	4530237	2026-11-27	Multichord CC 0.2.0	-	-
 Oido	app	Oido.app	15.53.0	Oido-v15.53.0	Oido-15.53.0-mac.zip	fb6f7bd4914f240de2be2b0b75d7170026b58630d245e6917d5edb63baf57e5d	32260889	2026-11-29	immersive sampler view, bounce in place (drums, replace + undo), MIDI FX in the chain, deduplicated plugin list, Ctrl+M mutes notes, cycle recording starts inside the cycle	-	13.0
+Chart	midi	Chart.component	0.5.5	Chart-v0.5.5	Chart-0.5.5-mac.zip	a0e113679810cb9fff9ec50ebe7eaf28a436a6c3af4eaac5c03ff61c6dc747d0	4857564	2026-11-29	Chart 0.5.5	Multichord CC.component	-
