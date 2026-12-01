@@ -24,10 +24,10 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **Tractors** (instrument) | 1.6.0 | [Tractors-1.6.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Tractors-v1.6.0/Tractors-1.6.0-mac.zip) |
 | **Unmasked** (instrument) | 1.3.0 | [Unmasked-1.3.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Unmasked-v1.3.0/Unmasked-1.3.0-mac.zip) |
 | **Faultline** (instrument) | 1.1.0 | [Faultline-1.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Faultline-v1.1.0/Faultline-1.1.0-mac.zip) |
-| **Megatron** (instrument) | 1.2.0 | [Megatron-1.2.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Megatron-v1.2.0/Megatron-1.2.0-mac.zip) |
 | **Salvage** (instrument) | 2.1.0 | [Salvage-2.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Salvage-v2.1.0/Salvage-2.1.0-mac.zip) |
 | **Impostor** (effect) | 1.2.0 | [Impostor-1.2.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Impostor-v1.2.0/Impostor-1.2.0-mac.zip) |
 | **Raygun** (instrument) | 1.3.0 | [Raygun-1.3.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Raygun-v1.3.0/Raygun-1.3.0-mac.zip) |
 | **Martinete** (instrument) | 0.4.0 | [Martinete-0.4.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Martinete-v0.4.0/Martinete-0.4.0-mac.zip) |
 | **Chart** (midi) | 0.7.2 | [Chart-0.7.2-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.7.2/Chart-0.7.2-mac.zip) |
 | **Oido** (app) | 15.68.0 | [Oido-15.68.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.68.0/Oido-15.68.0-mac.zip) |
+| **Megatron** (instrument) | 2.0.0 | [Megatron-2.0.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Megatron-v2.0.0/Megatron-2.0.0-mac.zip) |
