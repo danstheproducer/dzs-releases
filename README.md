@@ -30,3 +30,4 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **Salvage** (instrument) | 2.1.0 | [Salvage-2.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Salvage-v2.1.0/Salvage-2.1.0-mac.zip) |
 | **Impostor** (effect) | 1.2.0 | [Impostor-1.2.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Impostor-v1.2.0/Impostor-1.2.0-mac.zip) |
 | **Raygun** (instrument) | 1.3.0 | [Raygun-1.3.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Raygun-v1.3.0/Raygun-1.3.0-mac.zip) |
+| **Martinete** (instrument) | 0.4.0 | [Martinete-0.4.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Martinete-v0.4.0/Martinete-0.4.0-mac.zip) |
