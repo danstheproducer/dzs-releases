@@ -24,9 +24,9 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **VoxMutant** (effect) | 1.5.0 | [VoxMutant-1.5.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/VoxMutant-v1.5.0/VoxMutant-1.5.0-mac.zip) |
 | **VoxMutant Sing** (instrument) | 1.5.0 | [VoxMutantSing-1.5.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/VoxMutantSing-v1.5.0/VoxMutantSing-1.5.0-mac.zip) |
 | **Megalith** (instrument) | 1.0.0 | [Megalith-1.0.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Megalith-v1.0.0/Megalith-1.0.0-mac.zip) |
-| **Salvage** (instrument) | 1.0.0 | [Salvage-1.0.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Salvage-v1.0.0/Salvage-1.0.0-mac.zip) |
 | **Impostor** (effect) | 1.1.0 | [Impostor-1.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Impostor-v1.1.0/Impostor-1.1.0-mac.zip) |
 | **Raygun** (instrument) | 1.2.0 | [Raygun-1.2.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Raygun-v1.2.0/Raygun-1.2.0-mac.zip) |
 | **DZ Central** (app) | 1.8.0 | [DZCentral-1.8.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/DZCentral-v1.8.0/DZCentral-1.8.0-mac.zip) |
-| **Chart** (midi) | 0.6.3 | [Chart-0.6.3-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.6.3/Chart-0.6.3-mac.zip) |
-| **Oido** (app) | 15.56.0 | [Oido-15.56.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.56.0/Oido-15.56.0-mac.zip) |
+| **Salvage** (instrument) | 2.0.0 | [Salvage-2.0.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Salvage-v2.0.0/Salvage-2.0.0-mac.zip) |
+| **Oido** (app) | 15.58.0 | [Oido-15.58.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.58.0/Oido-15.58.0-mac.zip) |
+| **Chart** (midi) | 0.6.5 | [Chart-0.6.5-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.6.5/Chart-0.6.5-mac.zip) |
