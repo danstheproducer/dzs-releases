@@ -9,7 +9,6 @@ DIAMAT	instrument	DIAMAT.component	1.1.0	DIAMAT-v1.1.0	DIAMAT-1.1.0-mac.zip	f645
 Faultline	instrument	Faultline.component	1.0.0	Faultline-v1.0.0	Faultline-1.0.0-mac.zip	03537a7b36ef59d63b04d762ab11d2fc4f1436613dca6f5bfb1e43e0ebee9977	3318489	2026-11-26	Faultline 1.0.0	
 VoxMutant	effect	VoxMutant.component	1.5.0	VoxMutant-v1.5.0	VoxMutant-1.5.0-mac.zip	1f92401b8f7a7a9d012acf7eb0fb953c68cba64514da09caaacdedfa6d0b3221	3227945	2026-11-26	VoxMutant 1.5.0	
 VoxMutant Sing	instrument	VoxMutant Sing.component	1.5.0	VoxMutantSing-v1.5.0	VoxMutantSing-1.5.0-mac.zip	a4b2cd55cf343e096942b6fe168a17a24dae70aa63ef74c88bcb134cba151d96	4783920	2026-11-26	VoxMutant Sing 1.5.0	
-Megalith	instrument	Megalith.component	1.0.0	Megalith-v1.0.0	Megalith-1.0.0-mac.zip	dcb8f4b4fdcecb971f37673c344cb5af821e2e6eea1f9b40fd93745c3c1829c9	3352167	2026-11-26	Megalith 1.0.0	
 Impostor	effect	Impostor.component	1.1.0	Impostor-v1.1.0	Impostor-1.1.0-mac.zip	c12dc9e66d0ea05f24e4d514e60d81337e808d49e097ace624fe5c7c8e3d7f2f	4305405	2026-11-26	Impostor 1.1.0	
 Raygun	instrument	Raygun.component	1.2.0	Raygun-v1.2.0	Raygun-1.2.0-mac.zip	3da53bf69486555b840ddf251020a37decbe86049974e96b3c6068c657cd2095	3380997	2026-11-26	Raygun 1.2.0	
 Salvage	instrument	Salvage.component	2.0.0	Salvage-v2.0.0	Salvage-2.0.0-mac.zip	19b810421082821a18b13b547e090407d53810c0b4a54a62c59d85ae8afc8f85	4854758	2026-12-01	Salvage 2.0.0	-	-
@@ -17,3 +16,4 @@ HyperFract	instrument	HyperFract.component	2.0.0	HyperFract-v2.0.0	HyperFract-2.
 DZ Central	app	DZ Central.app	1.13.1	DZCentral-v1.13.1	DZCentral-1.13.1-mac.zip	dde471fe2a155fa32a8ceb8275fd1413865705344aeac7fed0ee04b05fbed87f	6013966	2026-12-01	safer updates	-	-
 Oido	app	Oido.app	15.65.0	Oido-v15.65.0	Oido-15.65.0-mac.zip	a3ad9f0777cd3df3c6520179482eac462f6eb69dd3417e17f66e3277ccf8a548	35629249	2026-12-01	build fix for GitHub (no behaviour change)	-	13.0
 Chart	midi	Chart.component	0.7.1	Chart-v0.7.1	Chart-0.7.1-mac.zip	b5dd87aa4d747b4106ddea2685687ba9076cd4269ce9d4ec6ae978317798932c	5139661	2026-12-01	Chart 0.7.1	Multichord CC.component	-
+Megatron	instrument	Megatron.component	1.1.0	Megatron-v1.1.0	Megatron-1.1.0-mac.zip	d5a00edf5767db1a5d8d13b8f7803d3d79b9beae0a50921628a2dff1084ef72c	3352177	2026-12-01	Megatron 1.1.0	Megalith.component	-
