@@ -29,4 +29,4 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **Salvage** (instrument) | 2.0.0 | [Salvage-2.0.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Salvage-v2.0.0/Salvage-2.0.0-mac.zip) |
 | **Oido** (app) | 15.58.0 | [Oido-15.58.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.58.0/Oido-15.58.0-mac.zip) |
 | **Chart** (midi) | 0.6.5 | [Chart-0.6.5-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.6.5/Chart-0.6.5-mac.zip) |
-| **DZ Central** (app) | 1.9.0 | [DZCentral-1.9.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/DZCentral-v1.9.0/DZCentral-1.9.0-mac.zip) |
+| **DZ Central** (app) | 1.10.0 | [DZCentral-1.10.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/DZCentral-v1.10.0/DZCentral-1.10.0-mac.zip) |
