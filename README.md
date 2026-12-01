@@ -27,6 +27,6 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **Salvage** (instrument) | 2.0.0 | [Salvage-2.0.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Salvage-v2.0.0/Salvage-2.0.0-mac.zip) |
 | **HyperFract** (instrument) | 2.0.0 | [HyperFract-2.0.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/HyperFract-v2.0.0/HyperFract-2.0.0-mac.zip) |
 | **DZ Central** (app) | 1.13.1 | [DZCentral-1.13.1-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/DZCentral-v1.13.1/DZCentral-1.13.1-mac.zip) |
-| **Oido** (app) | 15.65.0 | [Oido-15.65.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.65.0/Oido-15.65.0-mac.zip) |
 | **Chart** (midi) | 0.7.1 | [Chart-0.7.1-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.7.1/Chart-0.7.1-mac.zip) |
 | **Megatron** (instrument) | 1.1.0 | [Megatron-1.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Megatron-v1.1.0/Megatron-1.1.0-mac.zip) |
+| **Oido** (app) | 15.67.1 | [Oido-15.67.1-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.67.1/Oido-15.67.1-mac.zip) |
