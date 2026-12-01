@@ -26,7 +26,7 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **Impostor** (effect) | 1.1.0 | [Impostor-1.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Impostor-v1.1.0/Impostor-1.1.0-mac.zip) |
 | **Raygun** (instrument) | 1.2.0 | [Raygun-1.2.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Raygun-v1.2.0/Raygun-1.2.0-mac.zip) |
 | **Salvage** (instrument) | 2.0.0 | [Salvage-2.0.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Salvage-v2.0.0/Salvage-2.0.0-mac.zip) |
-| **Oido** (app) | 15.58.0 | [Oido-15.58.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.58.0/Oido-15.58.0-mac.zip) |
-| **Chart** (midi) | 0.6.5 | [Chart-0.6.5-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.6.5/Chart-0.6.5-mac.zip) |
-| **DZ Central** (app) | 1.10.0 | [DZCentral-1.10.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/DZCentral-v1.10.0/DZCentral-1.10.0-mac.zip) |
 | **HyperFract** (instrument) | 2.0.0 | [HyperFract-2.0.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/HyperFract-v2.0.0/HyperFract-2.0.0-mac.zip) |
+| **DZ Central** (app) | 1.13.1 | [DZCentral-1.13.1-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/DZCentral-v1.13.1/DZCentral-1.13.1-mac.zip) |
+| **Oido** (app) | 15.65.0 | [Oido-15.65.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.65.0/Oido-15.65.0-mac.zip) |
+| **Chart** (midi) | 0.7.1 | [Chart-0.7.1-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.7.1/Chart-0.7.1-mac.zip) |
