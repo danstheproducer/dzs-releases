@@ -12,7 +12,6 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 
 | | Version | Download |
 | --- | --- | --- |
-| **HyperFract** (instrument) | 1.0.1 | [HyperFract-1.0.1-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/HyperFract-v1.0.1/HyperFract-1.0.1-mac.zip) |
 | **The Arsenal** (instrument) | 1.1.0 | [TheArsenal-1.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/TheArsenal-v1.1.0/TheArsenal-1.1.0-mac.zip) |
 | **Meltdown** (instrument) | 5.0.1 | [Meltdown-5.0.1-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Meltdown-v5.0.1/Meltdown-5.0.1-mac.zip) |
 | **The Bully** (instrument) | 1.1.0 | [TheBully-1.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/TheBully-v1.1.0/TheBully-1.1.0-mac.zip) |
@@ -30,3 +29,4 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **Oido** (app) | 15.58.0 | [Oido-15.58.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.58.0/Oido-15.58.0-mac.zip) |
 | **Chart** (midi) | 0.6.5 | [Chart-0.6.5-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.6.5/Chart-0.6.5-mac.zip) |
 | **DZ Central** (app) | 1.10.0 | [DZCentral-1.10.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/DZCentral-v1.10.0/DZCentral-1.10.0-mac.zip) |
+| **HyperFract** (instrument) | 2.0.0 | [HyperFract-2.0.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/HyperFract-v2.0.0/HyperFract-2.0.0-mac.zip) |
