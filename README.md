@@ -30,4 +30,4 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **Martinete** (instrument) | 0.4.0 | [Martinete-0.4.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Martinete-v0.4.0/Martinete-0.4.0-mac.zip) |
 | **Chart** (midi) | 0.7.2 | [Chart-0.7.2-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.7.2/Chart-0.7.2-mac.zip) |
 | **Oido** (app) | 15.68.0 | [Oido-15.68.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.68.0/Oido-15.68.0-mac.zip) |
-| **Megatron** (instrument) | 2.1.0 | [Megatron-2.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Megatron-v2.1.0/Megatron-2.1.0-mac.zip) |
+| **Megatron** (instrument) | 2.2.0 | [Megatron-2.2.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Megatron-v2.2.0/Megatron-2.2.0-mac.zip) |
