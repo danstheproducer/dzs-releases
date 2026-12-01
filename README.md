@@ -15,7 +15,6 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **Meltdown** (instrument) | 5.0.1 | [Meltdown-5.0.1-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Meltdown-v5.0.1/Meltdown-5.0.1-mac.zip) |
 | **DIAMAT** (instrument) | 1.1.0 | [DIAMAT-1.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/DIAMAT-v1.1.0/DIAMAT-1.1.0-mac.zip) |
 | **DZ Central** (app) | 1.13.1 | [DZCentral-1.13.1-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/DZCentral-v1.13.1/DZCentral-1.13.1-mac.zip) |
-| **Oido** (app) | 15.67.1 | [Oido-15.67.1-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.67.1/Oido-15.67.1-mac.zip) |
 | **Feral** (instrument) | 1.6.0 | [Feral-1.6.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Feral-v1.6.0/Feral-1.6.0-mac.zip) |
 | **VoxMutant** (effect) | 1.6.0 | [VoxMutant-1.6.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/VoxMutant-v1.6.0/VoxMutant-1.6.0-mac.zip) |
 | **VoxMutant Sing** (instrument) | 1.6.0 | [VoxMutantSing-1.6.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/VoxMutantSing-v1.6.0/VoxMutantSing-1.6.0-mac.zip) |
@@ -31,3 +30,4 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **Raygun** (instrument) | 1.3.0 | [Raygun-1.3.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Raygun-v1.3.0/Raygun-1.3.0-mac.zip) |
 | **Martinete** (instrument) | 0.4.0 | [Martinete-0.4.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Martinete-v0.4.0/Martinete-0.4.0-mac.zip) |
 | **Chart** (midi) | 0.7.2 | [Chart-0.7.2-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.7.2/Chart-0.7.2-mac.zip) |
+| **Oido** (app) | 15.68.0 | [Oido-15.68.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.68.0/Oido-15.68.0-mac.zip) |
