@@ -12,21 +12,21 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 
 | | Version | Download |
 | --- | --- | --- |
-| **The Arsenal** (instrument) | 1.1.0 | [TheArsenal-1.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/TheArsenal-v1.1.0/TheArsenal-1.1.0-mac.zip) |
 | **Meltdown** (instrument) | 5.0.1 | [Meltdown-5.0.1-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Meltdown-v5.0.1/Meltdown-5.0.1-mac.zip) |
-| **The Bully** (instrument) | 1.1.0 | [TheBully-1.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/TheBully-v1.1.0/TheBully-1.1.0-mac.zip) |
-| **Feral** (instrument) | 1.5.0 | [Feral-1.5.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Feral-v1.5.0/Feral-1.5.0-mac.zip) |
-| **Tractors** (instrument) | 1.5.0 | [Tractors-1.5.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Tractors-v1.5.0/Tractors-1.5.0-mac.zip) |
-| **Unmasked** (instrument) | 1.2.0 | [Unmasked-1.2.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Unmasked-v1.2.0/Unmasked-1.2.0-mac.zip) |
 | **DIAMAT** (instrument) | 1.1.0 | [DIAMAT-1.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/DIAMAT-v1.1.0/DIAMAT-1.1.0-mac.zip) |
-| **Faultline** (instrument) | 1.0.0 | [Faultline-1.0.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Faultline-v1.0.0/Faultline-1.0.0-mac.zip) |
-| **VoxMutant** (effect) | 1.5.0 | [VoxMutant-1.5.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/VoxMutant-v1.5.0/VoxMutant-1.5.0-mac.zip) |
-| **VoxMutant Sing** (instrument) | 1.5.0 | [VoxMutantSing-1.5.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/VoxMutantSing-v1.5.0/VoxMutantSing-1.5.0-mac.zip) |
-| **Impostor** (effect) | 1.1.0 | [Impostor-1.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Impostor-v1.1.0/Impostor-1.1.0-mac.zip) |
-| **Raygun** (instrument) | 1.2.0 | [Raygun-1.2.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Raygun-v1.2.0/Raygun-1.2.0-mac.zip) |
-| **Salvage** (instrument) | 2.0.0 | [Salvage-2.0.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Salvage-v2.0.0/Salvage-2.0.0-mac.zip) |
-| **HyperFract** (instrument) | 2.0.0 | [HyperFract-2.0.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/HyperFract-v2.0.0/HyperFract-2.0.0-mac.zip) |
 | **DZ Central** (app) | 1.13.1 | [DZCentral-1.13.1-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/DZCentral-v1.13.1/DZCentral-1.13.1-mac.zip) |
 | **Chart** (midi) | 0.7.1 | [Chart-0.7.1-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.7.1/Chart-0.7.1-mac.zip) |
-| **Megatron** (instrument) | 1.1.0 | [Megatron-1.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Megatron-v1.1.0/Megatron-1.1.0-mac.zip) |
 | **Oido** (app) | 15.67.1 | [Oido-15.67.1-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.67.1/Oido-15.67.1-mac.zip) |
+| **Feral** (instrument) | 1.6.0 | [Feral-1.6.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Feral-v1.6.0/Feral-1.6.0-mac.zip) |
+| **VoxMutant** (effect) | 1.6.0 | [VoxMutant-1.6.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/VoxMutant-v1.6.0/VoxMutant-1.6.0-mac.zip) |
+| **VoxMutant Sing** (instrument) | 1.6.0 | [VoxMutantSing-1.6.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/VoxMutantSing-v1.6.0/VoxMutantSing-1.6.0-mac.zip) |
+| **The Bully** (instrument) | 1.2.0 | [TheBully-1.2.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/TheBully-v1.2.0/TheBully-1.2.0-mac.zip) |
+| **HyperFract** (instrument) | 2.1.0 | [HyperFract-2.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/HyperFract-v2.1.0/HyperFract-2.1.0-mac.zip) |
+| **The Arsenal** (instrument) | 1.2.0 | [TheArsenal-1.2.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/TheArsenal-v1.2.0/TheArsenal-1.2.0-mac.zip) |
+| **Tractors** (instrument) | 1.6.0 | [Tractors-1.6.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Tractors-v1.6.0/Tractors-1.6.0-mac.zip) |
+| **Unmasked** (instrument) | 1.3.0 | [Unmasked-1.3.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Unmasked-v1.3.0/Unmasked-1.3.0-mac.zip) |
+| **Faultline** (instrument) | 1.1.0 | [Faultline-1.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Faultline-v1.1.0/Faultline-1.1.0-mac.zip) |
+| **Megatron** (instrument) | 1.2.0 | [Megatron-1.2.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Megatron-v1.2.0/Megatron-1.2.0-mac.zip) |
+| **Salvage** (instrument) | 2.1.0 | [Salvage-2.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Salvage-v2.1.0/Salvage-2.1.0-mac.zip) |
+| **Impostor** (effect) | 1.2.0 | [Impostor-1.2.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Impostor-v1.2.0/Impostor-1.2.0-mac.zip) |
+| **Raygun** (instrument) | 1.3.0 | [Raygun-1.3.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Raygun-v1.3.0/Raygun-1.3.0-mac.zip) |

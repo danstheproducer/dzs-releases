@@ -1,19 +1,19 @@
 # name	kind	bundle	version	tag	file	sha256	size	date	notes
-The Arsenal	instrument	The Arsenal.component	1.1.0	TheArsenal-v1.1.0	TheArsenal-1.1.0-mac.zip	5e20a5c05d71d90daaa06e4a1a44da70a4b3650a13a9707efcea226b7fd73b66	4412411	2026-11-24	The Arsenal 1.1.0
 Meltdown	instrument	Meltdown.component	5.0.1	Meltdown-v5.0.1	Meltdown-5.0.1-mac.zip	7bb64ad975f9b553fae1e7594485437656e94d7a1c6ff1122cf458264bd9479e	3419580	2026-11-25	Rename: John Drop Tractor Bass -> Tractors 1.4.0, Riddim Forge -> Meltdown 5.0.1; DZ Central 1.6.0	Riddim Forge.component
-The Bully	instrument	The Bully.component	1.1.0	TheBully-v1.1.0	TheBully-1.1.0-mac.zip	ffccfa9a795ad1c644f6f1f7ee88ddd8b2154f8d6940f948400e9efd257be04c	7835861	2026-11-25	The Bully 1.1.0	
-Feral	instrument	Feral.component	1.5.0	Feral-v1.5.0	Feral-1.5.0-mac.zip	52f6c33554bb891c0861b020f7defc9295560bd9016b4819d7bae00ee30c1676	3664125	2026-11-25	Feral 1.5.0	
-Tractors	instrument	Tractors.component	1.5.0	Tractors-v1.5.0	Tractors-1.5.0-mac.zip	8aec0d6156aaeac12894d450905d609c161373846d1c498b52f6e86857a23a66	3415270	2026-11-25	Tractors 1.5.0	John Drop Tractor Bass.component
-Unmasked	instrument	Unmasked.component	1.2.0	Unmasked-v1.2.0	Unmasked-1.2.0-mac.zip	931fa9f8e19233b382a2bb53bb97b5868e89aa0182ff8cc803469252fbc5b9cb	4505615	2026-11-25	Unmasked 1.2.0	
 DIAMAT	instrument	DIAMAT.component	1.1.0	DIAMAT-v1.1.0	DIAMAT-1.1.0-mac.zip	f6456875b35d8340243aed710e3ec8f521f3683a435f87ef35b1edc8b7d069bd	97455	2026-11-25	microtonal scales (THE INTERNATIONALE row)	
-Faultline	instrument	Faultline.component	1.0.0	Faultline-v1.0.0	Faultline-1.0.0-mac.zip	03537a7b36ef59d63b04d762ab11d2fc4f1436613dca6f5bfb1e43e0ebee9977	3318489	2026-11-26	Faultline 1.0.0	
-VoxMutant	effect	VoxMutant.component	1.5.0	VoxMutant-v1.5.0	VoxMutant-1.5.0-mac.zip	1f92401b8f7a7a9d012acf7eb0fb953c68cba64514da09caaacdedfa6d0b3221	3227945	2026-11-26	VoxMutant 1.5.0	
-VoxMutant Sing	instrument	VoxMutant Sing.component	1.5.0	VoxMutantSing-v1.5.0	VoxMutantSing-1.5.0-mac.zip	a4b2cd55cf343e096942b6fe168a17a24dae70aa63ef74c88bcb134cba151d96	4783920	2026-11-26	VoxMutant Sing 1.5.0	
-Impostor	effect	Impostor.component	1.1.0	Impostor-v1.1.0	Impostor-1.1.0-mac.zip	c12dc9e66d0ea05f24e4d514e60d81337e808d49e097ace624fe5c7c8e3d7f2f	4305405	2026-11-26	Impostor 1.1.0	
-Raygun	instrument	Raygun.component	1.2.0	Raygun-v1.2.0	Raygun-1.2.0-mac.zip	3da53bf69486555b840ddf251020a37decbe86049974e96b3c6068c657cd2095	3380997	2026-11-26	Raygun 1.2.0	
-Salvage	instrument	Salvage.component	2.0.0	Salvage-v2.0.0	Salvage-2.0.0-mac.zip	19b810421082821a18b13b547e090407d53810c0b4a54a62c59d85ae8afc8f85	4854758	2026-12-01	Salvage 2.0.0	-	-
-HyperFract	instrument	HyperFract.component	2.0.0	HyperFract-v2.0.0	HyperFract-2.0.0-mac.zip	f60c6ed4f08cc53c05efebfe3274ef201ef3955d68f03fd1073510affcd03482	7715696	2026-12-01	HyperFract 2.0.0	-	-
 DZ Central	app	DZ Central.app	1.13.1	DZCentral-v1.13.1	DZCentral-1.13.1-mac.zip	dde471fe2a155fa32a8ceb8275fd1413865705344aeac7fed0ee04b05fbed87f	6013966	2026-12-01	safer updates	-	-
 Chart	midi	Chart.component	0.7.1	Chart-v0.7.1	Chart-0.7.1-mac.zip	b5dd87aa4d747b4106ddea2685687ba9076cd4269ce9d4ec6ae978317798932c	5139661	2026-12-01	Chart 0.7.1	Multichord CC.component	-
-Megatron	instrument	Megatron.component	1.1.0	Megatron-v1.1.0	Megatron-1.1.0-mac.zip	d5a00edf5767db1a5d8d13b8f7803d3d79b9beae0a50921628a2dff1084ef72c	3352177	2026-12-01	Megatron 1.1.0	Megalith.component	-
 Oido	app	Oido.app	15.67.1	Oido-v15.67.1	Oido-15.67.1-mac.zip	e7f0f9aec3c7b845b15f3cc35f0b2797d83d2f8849dffc93b94e5438f5a5c4c0	35990238	2026-12-01	export to Logic Pro — File/MORE ▸ EXPORT TO LOGIC… writes a native .logicx with tracks, audio and MIDI regions, tempo and meter changes, markers, fader/pan/mute/solo, sends and buses, AU plug-ins in order with their settings, MIDI FX (Chart) with its state, and volume, pan and plug-in parameter automation; Oído's own instruments and effects can be passed as audio stems; the Logic importer now reads plug-in automation, region gain and marker names more accurately	-	13.0
+Feral	instrument	Feral.component	1.6.0	Feral-v1.6.0	Feral-1.6.0-mac.zip	d12ca34641be68102969709f92dc199c2da0b0d9b472360f6cc0f2ebd7050b78	4845236	2026-12-01	Feral 1.6.0	-	-
+VoxMutant	effect	VoxMutant.component	1.6.0	VoxMutant-v1.6.0	VoxMutant-1.6.0-mac.zip	003c58c366ae0d679fa84f01378f57ea5724e53cc2547439893ea5132f44587b	4408609	2026-12-01	VoxMutant 1.6.0	-	-
+VoxMutant Sing	instrument	VoxMutant Sing.component	1.6.0	VoxMutantSing-v1.6.0	VoxMutantSing-1.6.0-mac.zip	3c7eb4eb3967fb7da6f57352a9398f4654a7d45d152958baf1b8923d39d3c4d8	5964914	2026-12-01	VoxMutant Sing 1.6.0	-	-
+The Bully	instrument	The Bully.component	1.2.0	TheBully-v1.2.0	TheBully-1.2.0-mac.zip	3dd378988cd6edb4f0d9f3f37a8b7aea73c633b7b879f3a0fd4f3b4cf24bea96	8981780	2026-12-01	The Bully 1.2.0	-	-
+HyperFract	instrument	HyperFract.component	2.1.0	HyperFract-v2.1.0	HyperFract-2.1.0-mac.zip	27c3985570e9834367bd291dba51aeab48f951b7782687f7e551dfeae3ad4ff5	8855370	2026-12-01	HyperFract 2.1.0	-	-
+The Arsenal	instrument	The Arsenal.component	1.2.0	TheArsenal-v1.2.0	TheArsenal-1.2.0-mac.zip	7a26c9c17a6839b4d3ab59632895f140e94aeec3d7b177a1527efcd68ab3ec32	5544953	2026-12-01	The Arsenal 1.2.0	-	-
+Tractors	instrument	Tractors.component	1.6.0	Tractors-v1.6.0	Tractors-1.6.0-mac.zip	4a5e6daf84a64ffec9827a8771405b283f27ea107d78ef279276d14c3cc29aaf	4595259	2026-12-01	Tractors 1.6.0	John Drop Tractor Bass.component	-
+Unmasked	instrument	Unmasked.component	1.3.0	Unmasked-v1.3.0	Unmasked-1.3.0-mac.zip	32baf60534c2ea8a64ba9a724ada7bba11472b2b3369bd5c6499886c6bab3d03	5687881	2026-12-01	Unmasked 1.3.0	-	-
+Faultline	instrument	Faultline.component	1.1.0	Faultline-v1.1.0	Faultline-1.1.0-mac.zip	b94251240153274cea081947e34c1ab95c21e23b175f02b115da914e85a61a1d	4501153	2026-12-01	Faultline 1.1.0	-	-
+Megatron	instrument	Megatron.component	1.2.0	Megatron-v1.2.0	Megatron-1.2.0-mac.zip	da398780d56d0e565d2855ab26801ab37b47c1acf9d07862ca491f1c33acce36	4535188	2026-12-01	Megatron 1.2.0	Megalith.component	-
+Salvage	instrument	Salvage.component	2.1.0	Salvage-v2.1.0	Salvage-2.1.0-mac.zip	dd6d6339e94e5de9fb4c7496a3ac088a2e93a6becf1e24bffe7a06f8db5e37cc	6010567	2026-12-01	Salvage 2.1.0	-	-
+Impostor	effect	Impostor.component	1.2.0	Impostor-v1.2.0	Impostor-1.2.0-mac.zip	35c73813338507d0c2c6e96f6f61e19968a7f444193504e7dd8cc9b45dc5077e	5480225	2026-12-01	Impostor 1.2.0	-	-
+Raygun	instrument	Raygun.component	1.3.0	Raygun-v1.3.0	Raygun-1.3.0-mac.zip	b9881ba8ddad41c40daaee9d49aa13650abfc6ed7c86a84c4b4061145b9b94ef	4563425	2026-12-01	Raygun 1.3.0	-	-
