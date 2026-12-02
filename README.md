@@ -19,7 +19,6 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **VoxMutant Sing** (instrument) | 1.6.0 | [VoxMutantSing-1.6.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/VoxMutantSing-v1.6.0/VoxMutantSing-1.6.0-mac.zip) |
 | **The Bully** (instrument) | 1.2.0 | [TheBully-1.2.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/TheBully-v1.2.0/TheBully-1.2.0-mac.zip) |
 | **HyperFract** (instrument) | 2.1.0 | [HyperFract-2.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/HyperFract-v2.1.0/HyperFract-2.1.0-mac.zip) |
-| **The Arsenal** (instrument) | 1.2.0 | [TheArsenal-1.2.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/TheArsenal-v1.2.0/TheArsenal-1.2.0-mac.zip) |
 | **Tractors** (instrument) | 1.6.0 | [Tractors-1.6.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Tractors-v1.6.0/Tractors-1.6.0-mac.zip) |
 | **Unmasked** (instrument) | 1.3.0 | [Unmasked-1.3.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Unmasked-v1.3.0/Unmasked-1.3.0-mac.zip) |
 | **Faultline** (instrument) | 1.1.0 | [Faultline-1.1.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Faultline-v1.1.0/Faultline-1.1.0-mac.zip) |
@@ -31,3 +30,4 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **Oido** (app) | 15.68.0 | [Oido-15.68.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.68.0/Oido-15.68.0-mac.zip) |
 | **DZ Central** (app) | 1.14.0 | [DZCentral-1.14.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/DZCentral-v1.14.0/DZCentral-1.14.0-mac.zip) |
 | **Megatron** (instrument) | 2.7.0 | [Megatron-2.7.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Megatron-v2.7.0/Megatron-2.7.0-mac.zip) |
+| **The Arsenal** (instrument) | 1.3.0 | [TheArsenal-1.3.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/TheArsenal-v1.3.0/TheArsenal-1.3.0-mac.zip) |
