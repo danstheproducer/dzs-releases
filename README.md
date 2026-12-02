@@ -30,4 +30,4 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **Chart** (midi) | 0.7.2 | [Chart-0.7.2-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.7.2/Chart-0.7.2-mac.zip) |
 | **Oido** (app) | 15.68.0 | [Oido-15.68.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.68.0/Oido-15.68.0-mac.zip) |
 | **DZ Central** (app) | 1.14.0 | [DZCentral-1.14.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/DZCentral-v1.14.0/DZCentral-1.14.0-mac.zip) |
-| **Megatron** (instrument) | 2.6.0 | [Megatron-2.6.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Megatron-v2.6.0/Megatron-2.6.0-mac.zip) |
+| **Megatron** (instrument) | 2.7.0 | [Megatron-2.7.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Megatron-v2.7.0/Megatron-2.7.0-mac.zip) |
