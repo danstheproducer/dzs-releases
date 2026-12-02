@@ -12,7 +12,6 @@ Faultline	instrument	Faultline.component	1.1.0	Faultline-v1.1.0	Faultline-1.1.0-
 Salvage	instrument	Salvage.component	2.1.0	Salvage-v2.1.0	Salvage-2.1.0-mac.zip	dd6d6339e94e5de9fb4c7496a3ac088a2e93a6becf1e24bffe7a06f8db5e37cc	6010567	2026-12-01	Salvage 2.1.0	-	-
 Impostor	effect	Impostor.component	1.2.0	Impostor-v1.2.0	Impostor-1.2.0-mac.zip	35c73813338507d0c2c6e96f6f61e19968a7f444193504e7dd8cc9b45dc5077e	5480225	2026-12-01	Impostor 1.2.0	-	-
 Raygun	instrument	Raygun.component	1.3.0	Raygun-v1.3.0	Raygun-1.3.0-mac.zip	b9881ba8ddad41c40daaee9d49aa13650abfc6ed7c86a84c4b4061145b9b94ef	4563425	2026-12-01	Raygun 1.3.0	-	-
-Martinete	instrument	Martinete.component	0.4.0	Martinete-v0.4.0	Martinete-0.4.0-mac.zip	f0957c9a9452e0adde84f9b30b953fdced093ffb1c7d52c3db80b41992bb7175	3659315	2026-12-01	Martinete 0.4.0	-	-
 Chart	midi	Chart.component	0.7.2	Chart-v0.7.2	Chart-0.7.2-mac.zip	4d7fa5b3ad1bfbce48a1e17ac809ac0f2a1a3324d38a6b3525577af1d873a3a2	5146692	2026-12-01	Chart 0.7.2	Multichord CC.component	-
 DZ Central	app	DZ Central.app	1.14.0	DZCentral-v1.14.0	DZCentral-1.14.0-mac.zip	3e8c17ac34ff406966c1f1444eab426a59c2b1e4c4d20ec7840a374c00a162c5	6015158	2026-12-01	the red sign is the update button	-	-
 Megatron	instrument	Megatron.component	2.7.0	Megatron-v2.7.0	Megatron-2.7.0-mac.zip	f5ddd96db22ad7b0d4a207fefdc8c4d714c0005c2faec3f6015640f942e40850	4650236	2026-12-02	Megatron 2.7.0	Megalith.component	-
