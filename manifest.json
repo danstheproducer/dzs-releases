@@ -1,6 +1,6 @@
 {
   "company": "Dead Zero",
-  "updated": "2026-12-02T13:08:12Z",
+  "updated": "2026-12-02T18:54:53Z",
   "items": [
     { "name": "Meltdown", "kind": "instrument", "bundle": "Meltdown.component", "version": "5.0.1", "url": "https://github.com/danstheproducer/dzs-releases/releases/download/Meltdown-v5.0.1/Meltdown-5.0.1-mac.zip", "sha256": "7bb64ad975f9b553fae1e7594485437656e94d7a1c6ff1122cf458264bd9479e", "size": 3419580, "date": "2026-11-25", "notes": "Rename: John Drop Tractor Bass -> Tractors 1.4.0, Riddim Forge -> Meltdown 5.0.1; DZ Central 1.6.0", "replaces": ["Riddim Forge.component"], "minOS": "" },
     { "name": "DIAMAT", "kind": "instrument", "bundle": "DIAMAT.component", "version": "1.1.0", "url": "https://github.com/danstheproducer/dzs-releases/releases/download/DIAMAT-v1.1.0/DIAMAT-1.1.0-mac.zip", "sha256": "f6456875b35d8340243aed710e3ec8f521f3683a435f87ef35b1edc8b7d069bd", "size": 97455, "date": "2026-11-25", "notes": "microtonal scales (THE INTERNATIONALE row)", "replaces": [], "minOS": "" },
@@ -19,6 +19,6 @@
     { "name": "Megatron", "kind": "instrument", "bundle": "Megatron.component", "version": "2.7.0", "url": "https://github.com/danstheproducer/dzs-releases/releases/download/Megatron-v2.7.0/Megatron-2.7.0-mac.zip", "sha256": "f5ddd96db22ad7b0d4a207fefdc8c4d714c0005c2faec3f6015640f942e40850", "size": 4650236, "date": "2026-12-02", "notes": "Megatron 2.7.0", "replaces": ["Megalith.component"], "minOS": "" },
     { "name": "The Arsenal", "kind": "instrument", "bundle": "The Arsenal.component", "version": "1.3.0", "url": "https://github.com/danstheproducer/dzs-releases/releases/download/TheArsenal-v1.3.0/TheArsenal-1.3.0-mac.zip", "sha256": "4bcadb755493cd2d27fc36e37a523f535a68ea26a8f4389bc1ce46778f36b825", "size": 5543142, "date": "2026-12-02", "notes": "The Arsenal 1.3.0", "replaces": [], "minOS": "" },
     { "name": "Chart", "kind": "midi", "bundle": "Chart.component", "version": "0.7.4", "url": "https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.7.4/Chart-0.7.4-mac.zip", "sha256": "2b22767bd2a7b3c7b53a389c41adf383b8c5feabdd39e1fcd3ee8ded025cb013", "size": 5222096, "date": "2026-12-02", "notes": "Chart 0.7.4", "replaces": ["Multichord CC.component"], "minOS": "" },
-    { "name": "Oido", "kind": "app", "bundle": "Oido.app", "version": "15.72.0", "url": "https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.72.0/Oido-15.72.0-mac.zip", "sha256": "ab2d46bb4f401acc2d91b1753902528460bbe80f9ad229d106a13b4730c6aa67", "size": 36979681, "date": "2026-12-02", "notes": "tomas de ciclo por vuelta, panel CLIP nuevo, barra de tablet en una fila, Discos libres con MIDI", "replaces": [], "minOS": "13.0" }
+    { "name": "Oido", "kind": "app", "bundle": "Oido.app", "version": "15.75.2", "url": "https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.75.2/Oido-15.75.2-mac.zip", "sha256": "58afe89f7bcbc269289739a9ee55ad436b915ef5450275f2ff10399b89e672a8", "size": 38824112, "date": "2026-12-02", "notes": "five-track loop station (RC-505 style) on Mac, tablet, Komplete Kontrol and MIDI pedals", "replaces": [], "minOS": "13.0" }
   ]
 }
