@@ -29,5 +29,5 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **Megatron** (instrument) | 2.7.0 | [Megatron-2.7.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Megatron-v2.7.0/Megatron-2.7.0-mac.zip) |
 | **The Arsenal** (instrument) | 1.3.0 | [TheArsenal-1.3.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/TheArsenal-v1.3.0/TheArsenal-1.3.0-mac.zip) |
 | **Keyfall** (instrument) | 0.6.5 | [Keyfall-0.6.5-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Keyfall-v0.6.5/Keyfall-0.6.5-mac.zip) |
-| **Oido** (app) | 15.99.0 | [Oido-15.99.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.99.0/Oido-15.99.0-mac.zip) |
 | **Chart** (midi) | 0.7.5 | [Chart-0.7.5-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.7.5/Chart-0.7.5-mac.zip) |
+| **Oido** (app) | 15.100.0 | [Oido-15.100.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.100.0/Oido-15.100.0-mac.zip) |
