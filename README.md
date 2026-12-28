@@ -44,4 +44,4 @@ up to date. Quit Logic before updating, then reopen it. Plug-ins appear in Logic
 | **Chart** (midi) | 0.7.5 | [Chart-0.7.5-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Chart-v0.7.5/Chart-0.7.5-mac.zip) |
 | **Grave** (instrument) | 0.6.0 | [Grave-0.6.0-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Grave-v0.6.0/Grave-0.6.0-mac.zip) |
 | **Keyfall** (instrument) | 0.7.2 | [Keyfall-0.7.2-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Keyfall-v0.7.2/Keyfall-0.7.2-mac.zip) |
-| **Oido** (app) | 15.106.12 | [Oido-15.106.12-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.106.12/Oido-15.106.12-mac.zip) |
+| **Oido** (app) | 15.106.13 | [Oido-15.106.13-mac.zip](https://github.com/danstheproducer/dzs-releases/releases/download/Oido-v15.106.13/Oido-15.106.13-mac.zip) |
